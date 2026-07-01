@@ -1,6 +1,6 @@
-**MicroClima EDGE**
+# MicroClima EDGE
 
-Sistema de Monitoramento e Controle Automatizado de Estufas Inteligentes IoT 
+## Sistema de Monitoramento e Controle Automatizado de Estufas Inteligentes IoT 
 
 **Identificação dos Integrantes do Grupo** 
 
@@ -12,38 +12,38 @@ Sistema de Monitoramento e Controle Automatizado de Estufas Inteligentes IoT
 
 **Integrante 4: Guilherme de Sá Gonçalves \- 211031056**
 
-**1\. Descrição do Produto Selecionado: Niwa OPA Smart Greenhouse** 
+## 1\. Descrição do Produto Selecionado: Niwa OPA Smart Greenhouse
 
 **1.1. Funções Principais, Público-Alvo e Contexto de Uso** 
 
 Este projeto toma como referência o **Niwa OPA Smart Greenhouse**, um módulo residencial fechado de cultivo interno automatizado nascido em plataformas de financiamento coletivo (***Kickstarter***). O **Niwa OPA** opera como um ecossistema compacto projetado para manter pequenas plantas e hortaliças vivas em ambientes fechados, gerenciando rotinas de iluminação, rega e exaustão por meio de um aplicativo proprietário na nuvem. Contudo, com o objetivo de transpor esses conceitos para uma implementação prática e viável no ecossistema acadêmico, o grupo propõe o desenvolvimento do ***MicroClima EDGE — Sistema de Monitoramento e Controle Automatizado de Estufas Inteligentes.*** O MicroClima EDGE não visa replicar a estrutura física injetada e proprietária do produto comercial, mas sim recriar e expandir sua lógica de controle microclimático autônomo baseado em **Edge Computing**, introduzindo camadas focadas em automação de segurança local. 
 
-•  **Funções Principais:** Regulação microclimática interna ativa (Acionamento automático de ventiladores para exaustão térmica); irrigação automatizada via atuadores de bombeamento; interface visual direta em display local para monitoramento de bancada; telemetria contínua de variáveis ambientais para servidores de código aberto; e um subsistema inédito de proteção contra intempéries externas baseado em sensores periféricos com alarmes sonoros e visuais imediatos. 
+  -  **Funções Principais:** Regulação microclimática interna ativa (Acionamento automático de ventiladores para exaustão térmica); irrigação automatizada via atuadores de bombeamento; interface visual direta em display local para monitoramento de bancada; telemetria contínua de variáveis ambientais para servidores de código aberto; e um subsistema inédito de proteção contra intempéries externas baseado em sensores periféricos com alarmes sonoros e visuais imediatos. 
 
-•  **Público-Alvo:** Hobbistas de agricultura urbana, estudantes de automação, e desenvolvedores de sistemas embarcados que necessitam de uma arquitetura aberta, barata e modular para controle biológico residencial ou de laboratório. 
+- **Público-Alvo:** Hobbistas de agricultura urbana, estudantes de automação, e desenvolvedores de sistemas embarcados que necessitam de uma arquitetura aberta, barata e modular para controle biológico residencial ou de laboratório. 
 
-•  **Contexto de Uso:** Maquetes funcionais de testes agrícolas, pequenas estufas domésticas ou módulos de cultivo científico de bancada, operando em ambientes onde a oscilação térmica local ou a exposição a chuvas repentinas exijam respostas rápidas e automáticas do hardware local. 
+- **Contexto de Uso:** Maquetes funcionais de testes agrícolas, pequenas estufas domésticas ou módulos de cultivo científico de bancada, operando em ambientes onde a oscilação térmica local ou a exposição a chuvas repentinas exijam respostas rápidas e automáticas do hardware local. 
 
 **1.2. Componentes e Sensores Utilizados** 
 
 O hardware interno do Niwa OPA é composto por uma matriz dedicada de sensores e atuadores simples: 
 
-•  **Sensor de Temperatura e Umidade do Ar:** Transdutor digital calibrado (linha Sensirion SHT) responsável por medir as flutuações térmicas e a umidade relativa interna. 
+-  **Sensor de Temperatura e Umidade do Ar:** Transdutor digital calibrado (linha Sensirion SHT) responsável por medir as flutuações térmicas e a umidade relativa interna. 
 
-•  **Sensor de Luminosidade:** Fotodíodo simples para quantificar a intensidade luminosa incidente e validar a execução do ciclo de fotoperíodo.   
-•  **Sensores de Nível e Umidade do Solo:** Sondas baseadas em medição capacitiva para detectar o nível de água no reservatório principal e o teor de água na terra próximo às raízes. 
+-  **Sensor de Luminosidade:** Fotodíodo simples para quantificar a intensidade luminosa incidente e validar a execução do ciclo de fotoperíodo.   
+-  **Sensores de Nível e Umidade do Solo:** Sondas baseadas em medição capacitiva para detectar o nível de água no reservatório principal e o teor de água na terra próximo às raízes. 
 
-•  **Atuadores Locais:** Mini bomba de água de corrente contínua (DC) para irrigação; lâmpadas LED para iluminação artificial; e um cooler mecânico para exaustão e renovação do ar. 
+-  **Atuadores Locais:** Mini bomba de água de corrente contínua (DC) para irrigação; lâmpadas LED para iluminação artificial; e um cooler mecânico para exaustão e renovação do ar. 
 
 **1.3. Tecnologias de Comunicação e Controle Embarcadas** 
 
-•  **Microcontrolador Central:** Unidade de processamento baseada em arquitetura ARM Cortex-M de baixo consumo, responsável pela execução do ciclo principal de leitura e controle. 
+-  **Microcontrolador Central:** Unidade de processamento baseada em arquitetura ARM Cortex-M de baixo consumo, responsável pela execução do ciclo principal de leitura e controle. 
 
-•  **Conectividade Sem Fio:** Módulo de rádio Wi-Fi integrado (operando em 2.4 GHz sob o padrão IEEE 802.11 b/g/n) utilizado para estabelecer a comunicação direta com os servidores em nuvem. 
+-  **Conectividade Sem Fio:** Módulo de rádio Wi-Fi integrado (operando em 2.4 GHz sob o padrão IEEE 802.11 b/g/n) utilizado para estabelecer a comunicação direta com os servidores em nuvem. 
 
-•  **Lógica de Controle:** Algoritmo simples de controle em malha fechada executado localmente (garantindo que os atuadores funcionem mesmo se o Wi-Fi cair) emparelhado com uma máquina de estados finitos que dita se o sistema está em modo de irrigação, ventilação ou repouso. 
+-  **Lógica de Controle:** Algoritmo simples de controle em malha fechada executado localmente (garantindo que os atuadores funcionem mesmo se o Wi-Fi cair) emparelhado com uma máquina de estados finitos que dita se o sistema está em modo de irrigação, ventilação ou repouso. 
 
-**2\. Análise Técnica do Funcionamento** 
+## 2\. Análise Técnica do Funcionamento
 
 **2.1. Principais Módulos do Sistema** 
 
@@ -64,13 +64,13 @@ O sistema embarcado do produto baseia-se na divisão estrita de quatro módulos 
 
 **2.2. Identificação de Tecnologias Críticas** 
 
-•  **Protocolo de Comunicação Leve (MQTT):** Crucial para garantir que o dispositivo envie dados de telemetria de forma rápida, estável e com consumo de rede mínimo, operando por eventos. 
+-  **Protocolo de Comunicação Leve (MQTT):** Crucial para garantir que o dispositivo envie dados de telemetria de forma rápida, estável e com consumo de rede mínimo, operando por eventos. 
 
-•  **Isolamento de Potência:** O acionamento de motores (Bombas e ventiladores) gera ruído elétrico e picos de corrente reversa (*Kickback* indutivo). O uso de relés optoacoplados é uma tecnologia crítica para proteger o microcontrolador contra travamentos e reinicializações indesejadas. 
+-  **Isolamento de Potência:** O acionamento de motores (Bombas e ventiladores) gera ruído elétrico e picos de corrente reversa (*Kickback* indutivo). O uso de relés optoacoplados é uma tecnologia crítica para proteger o microcontrolador contra travamentos e reinicializações indesejadas. 
 
-•  **Sistemas Operacionais de Tempo Real (RTOS):** Essenciais para garantir o determinismo do sistema. O escalonamento de tarefas em paralelo impede que rotinas lentas de rede (Como tentar reconectar ao Wi Fi) travem as leituras de segurança dos sensores locais. 
+-  **Sistemas Operacionais de Tempo Real (RTOS):** Essenciais para garantir o determinismo do sistema. O escalonamento de tarefas em paralelo impede que rotinas lentas de rede (Como tentar reconectar ao Wi Fi) travem as leituras de segurança dos sensores locais. 
 
-**3\. Proposta de Reprodução com ESP32** 
+## 3\. Proposta de Reprodução com ESP32 
 
 **3.1. Descrição Conceitual de Implementação no Ecossistema ESP-IDF** 
 
@@ -80,26 +80,26 @@ O diferencial proposto para o MicroClima EDGE em relação aos projetos comuns s
 
 **Componentes Selecionados do Ecossistema:** 
 
-•  **Processador:** ESP32 (Módulo NodeMCU ESP32-WROOM-32E). 
+-  **Processador:** ESP32 (Módulo NodeMCU ESP32-WROOM-32E). 
 
-•  **Sensor de Clima Interno:** Sensor de Pressão e Temperatura **BMP280** (comunicação via barramento  **I2C**). 
+-  **Sensor de Clima Interno:** Sensor de Pressão e Temperatura **BMP280** (comunicação via barramento  **I2C**). 
 
-• **Sensor de Intempéries Externas:** Sensor de Chuva Digital (Leitura via pino GPIO configurado com interrupção externa).   
-•  **Interface Visual Local:** Display LCD 16x2 com módulo adaptador **I2C (PCF8574)**, reduzindo o uso de pinos da ESP32 para apenas dois (SDA e SCL). 
+- **Sensor de Intempéries Externas:** Sensor de Chuva Digital (Leitura via pino GPIO configurado com interrupção externa).   
+-  **Interface Visual Local:** Display LCD 16x2 com módulo adaptador **I2C (PCF8574)**, reduzindo o uso de pinos da ESP32 para apenas dois (SDA e SCL). 
 
-•  **Interface de Alerta Local:** LED RGB de cátodo comum e um Buzzer ativo de 5V para alarmes sonoros imediatos. 
+-  **Interface de Alerta Local:** LED RGB de cátodo comum e um Buzzer ativo de 5V para alarmes sonoros imediatos. 
 
-•  **Atuadores de Climatização:** Módulo Relé de 2 Canais optoacoplado para acionamento de um Cooler de 12V (Ventilação) e uma Mini Bomba de Água DC (Rega). 
+-  **Atuadores de Climatização:** Módulo Relé de 2 Canais optoacoplado para acionamento de um Cooler de 12V (Ventilação) e uma Mini Bomba de Água DC (Rega). 
 
 **Divisão de Tarefas (Tasks FreeRTOS) no Firmware:** 
 
-•  vTaskSensors (Prioridade Média): Realiza a leitura periódica do BMP280 via I2C a cada 2 segundos e checa o estado do sensor de chuva por interrupção. 
+-  vTaskSensors (Prioridade Média): Realiza a leitura periódica do BMP280 via I2C a cada 2 segundos e checa o estado do sensor de chuva por interrupção. 
 
-•  vTaskControl (Prioridade Alta): Executa a máquina de estados. Avalia os dados e aciona os relés imediatamente caso as metas saiam do padrão ou comece a chover. 
+-  vTaskControl (Prioridade Alta): Executa a máquina de estados. Avalia os dados e aciona os relés imediatamente caso as metas saiam do padrão ou comece a chover. 
 
-•  vTaskDisplay (Prioridade Baixa): Atualiza o ecrã LCD 16x2 com os dados de temperatura e os estados dos motores. 
+-  vTaskDisplay (Prioridade Baixa): Atualiza o ecrã LCD 16x2 com os dados de temperatura e os estados dos motores. 
 
-•  vTaskTelemetry (Prioridade Média-Baixa): Gerencia a pilha do esp\_wifi e publica os dados formatados em JSON via cliente MQTT oficial do ESP-IDF para um painel de monitoramento em nuvem (ThingsBoard ou Adafruit IO). 
+-  vTaskTelemetry (Prioridade Média-Baixa): Gerencia a pilha do esp\_wifi e publica os dados formatados em JSON via cliente MQTT oficial do ESP-IDF para um painel de monitoramento em nuvem (ThingsBoard ou Adafruit IO). 
 
 **3.2. Diagrama Conceitual do Sistema (Blocos)**   
 
@@ -120,7 +120,7 @@ O diferencial proposto para o MicroClima EDGE em relação aos projetos comuns s
 
 3\. **Concorrência no Barramento I2C:** Como o LCD e o BMP280 compartilham as mesmas linhas físicas (SDA/SCL), conflitos de escrita podem travar as leituras críticas de temperatura.  *Mitigação:* Utilização de semáforos Mutex nativos do FreeRTOS no código para garantir que apenas uma tarefa acesse o barramento I2C de cada vez. 
 
-**4\. Pesquisa Bibliográfica e Tecnológica** 
+## 4\. Pesquisa Bibliográfica e Tecnológica 
 
 **4.1. Grupo A: Artigos sobre Tecnologias Viabilizadoras (Protocolos, Arquitetura e Comunicação)** 
 
